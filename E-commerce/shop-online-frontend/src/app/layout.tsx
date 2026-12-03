@@ -14,10 +14,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-       <body suppressHydrationWarning={true}>
+      <body suppressHydrationWarning={true}>
         <UserProvider> 
+        <CartProvider>
           <ToastContainer position="top-right" autoClose={3000} />
           {children}
+          </CartProvider>
         </UserProvider>
       </body>
     </html>
