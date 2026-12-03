@@ -1,4 +1,4 @@
-// Add Task 2 code here
+// Task 2: Set Up a MongoDB Connection
 
 import mongoose from "mongoose";
 
