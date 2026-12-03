@@ -17,8 +17,10 @@ export default function RootLayout({
       <body suppressHydrationWarning={true}>
         <UserProvider> 
         <CartProvider>
+          <Navbar />
           <ToastContainer position="top-right" autoClose={3000} />
           {children}
+          <Footer />
           </CartProvider>
         </UserProvider>
       </body>
